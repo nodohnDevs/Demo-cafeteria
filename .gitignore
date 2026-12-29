@@ -1,0 +1,25 @@
+# Documentación interna y especificaciones (nunca subir a repositorios ni despliegues)
+BRIEF.md
+DESIGN.md
+AGENTS.md
+specs/
+.specify/
+.agents/
+
+# Variables de entorno y configuraciones locales
+.env
+.env.*
+.netlify/
+.vscode/
+
+# Dependencias y salidas de compilación / archivos temporales
+node_modules/
+dist/
+out/
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db

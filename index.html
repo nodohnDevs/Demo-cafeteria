@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NODO Coffee — Café de especialidad</title>
+  <meta name="description" content="Café de especialidad, tueste artesanal y repostería hecha cada mañana en un espacio cálido para trabajar o compartir." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#3E261A" />
+  <link rel="icon" type="image/jpeg" href="img/logo/logo-nodo-coffee.jpg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="NODO Coffee" />
+  <meta property="og:title" content="NODO Coffee — Café de especialidad" />
+  <meta property="og:description" content="Tueste fresco, repostería hecha cada mañana y un espacio cálido para quedarte." />
+  <meta property="og:image" content="img/logo/logo-nodo-coffee.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:alt" content="Logotipo de NODO Coffee" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="NODO Coffee — Café de especialidad" />
+  <meta name="twitter:description" content="Tueste fresco, repostería hecha cada mañana y un espacio cálido para quedarte." />
+  <meta name="twitter:image" content="img/logo/logo-nodo-coffee.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Animación de entrada: jarra sirviendo café + marca NODO Coffee -->
+  <div class="splash" id="coffeeSplash" role="presentation" aria-hidden="true">
+    <div class="splash__ring splash__ring--outer"></div>
+    <div class="splash__ring splash__ring--inner"></div>
+
+    <div class="splash__content">
+      <svg class="splash__scene" viewBox="0 0 280 215" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <clipPath id="cupLiquidClip">
+            <path d="M79 144 H145 L139 182 C137 187 126 190 112 190 C98 190 87 187 85 182 Z" />
+          </clipPath>
+          <linearGradient id="espressoFill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#A76D4D" />
+            <stop offset="22%" stop-color="#5B3A29" />
+            <stop offset="100%" stop-color="#3E261A" />
+          </linearGradient>
+          <linearGradient id="kettleBody" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#5B3A29" />
+            <stop offset="55%" stop-color="#3E261A" />
+            <stop offset="100%" stop-color="#2D1B12" />
+          </linearGradient>
+        </defs>
+
+        <!-- Sombra suave bajo el platillo -->
+        <ellipse class="splash__shadow" cx="112" cy="197" rx="56" ry="6" fill="rgba(91, 58, 41, 0.14)" />
+
+        <!-- Vapor aromático saliendo de la taza -->
+        <g class="splash__steam" stroke="#8C5639" stroke-width="2" stroke-linecap="round" fill="none">
+          <path class="splash__steam-line splash__steam-line--1" d="M97 132 C92 120, 102 110, 96 98" />
+          <path class="splash__steam-line splash__steam-line--2" d="M112 130 C107 116, 118 106, 112 92" />
+          <path class="splash__steam-line splash__steam-line--3" d="M127 132 C122 120, 132 110, 126 98" />
+        </g>
+
+        <!-- Chorro de café cayendo desde el pico de la jarra hacia la taza -->
+        <path class="splash__stream" d="M134 71 Q113 88 112 176" stroke="#5B3A29" stroke-width="4.2" stroke-linecap="round" />
+        <path class="splash__stream splash__stream--highlight" d="M134 71 Q114 88 113 174" stroke="#A76D4D" stroke-width="1.4" stroke-linecap="round" />
+
+        <!-- Taza de cerámica y café llenándose -->
+        <g class="splash__cup">
+          <!-- Fondo interior de la taza -->
+          <path d="M77 142 H147 L140 183 C138 189 126 192 112 192 C98 192 86 189 84 183 Z" fill="#FAF7F2" />
+
+          <!-- Líquido subiendo dentro de la taza -->
+          <g clip-path="url(#cupLiquidClip)">
+            <g class="splash__liquid">
+              <path class="splash__wave" d="M70 147 Q91 143 112 147 T154 147 V200 H70 Z" fill="url(#espressoFill)" />
+              <ellipse cx="112" cy="147" rx="33" ry="3.2" fill="#C2B280" opacity="0.72" />
+            </g>
+          </g>
+
+          <!-- Asa y contorno de la taza -->
+          <path d="M78 151 H65 C58 151 56 160 58 168 C60 175 68 178 81 177" stroke="#3E261A" stroke-width="3.2" stroke-linecap="round" fill="none" />
+          <path d="M77 142 H147 L140 183 C138 189 126 192 112 192 C98 192 86 189 84 183 Z" stroke="#3E261A" stroke-width="3.2" stroke-linejoin="round" fill="none" />
+          <ellipse cx="112" cy="142" rx="35" ry="4.5" fill="none" stroke="#3E261A" stroke-width="2.6" />
+
+          <!-- Platillo -->
+          <path d="M62 193 Q112 201 162 193" stroke="#3E261A" stroke-width="3.2" stroke-linecap="round" fill="none" />
+        </g>
+
+        <!-- Jarra cuello de ganso (kettle) inclinándose para servir -->
+        <g class="splash__kettle">
+          <!-- Pico cuello de ganso -->
+          <path d="M179 88 C163 89, 158 67, 146 58 L139 55" stroke="#3E261A" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+          <path d="M179 88 C163 89, 158 67, 146 58 L139 55" stroke="#A76D4D" stroke-width="1.3" stroke-linecap="round" fill="none" opacity="0.5" />
+          <!-- Asa de madera de la jarra -->
+          <path d="M225 56 H240 C248 56 250 67 248 79 C246 89 239 94 227 94" stroke="#8C5639" stroke-width="4.4" stroke-linecap="round" fill="none" />
+          <!-- Cuerpo de la jarra -->
+          <path d="M182 47 H222 L229 98 C229 102 225 105 220 105 H184 C179 105 175 102 175 98 Z" fill="url(#kettleBody)" stroke="#2D1B12" stroke-width="2.4" stroke-linejoin="round" />
+          <!-- Reflejo metálico cálido -->
+          <path d="M188 55 L184 96" stroke="#E4CDAF" stroke-width="2" stroke-linecap="round" opacity="0.35" />
+          <!-- Tapa y perilla de madera -->
+          <path d="M180 47 Q202 39 224 47 Z" fill="#A76D4D" stroke="#2D1B12" stroke-width="2.2" stroke-linejoin="round" />
+          <circle cx="202" cy="39" r="4.5" fill="#8C5639" stroke="#2D1B12" stroke-width="2" />
+        </g>
+      </svg>
+
+      <div class="splash__brand">
+        <p class="splash__title">NODO<span>Coffee</span></p>
+        <p class="splash__sub">Café de especialidad</p>
+        <div class="splash__bar"><span class="splash__bar-fill"></span></div>
+      </div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#menu">Saltar al menú</a>
+
+  <!-- Navegación principal -->
+  <header class="nav" id="mainNav">
+    <div class="nav__inner">
+      <nav class="nav__links" aria-label="Principal">
+        <a href="#menu" data-nav-link>Menú</a>
+        <a href="#nuestro-cafe" data-nav-link>Nuestro café</a>
+        <a href="#comunidad" data-nav-link>Comunidad</a>
+        <a href="#visitanos" data-nav-link>Visítanos</a>
+      </nav>
+
+      <a class="logo" href="#" aria-label="NODO Coffee, ir al inicio">
+        <img
+          src="img/logo/logo-nodo-coffee.jpg"
+          alt="Logotipo de NODO Coffee"
+          class="logo__img"
+          width="44"
+          height="44"
+        />
+        <span class="logo__text">NODO<span>Coffee</span></span>
+      </a>
+
+      <div class="nav__actions">
+        <a class="btn btn--outline" href="#visitanos">Cómo llegar</a>
+        <button
+          class="nav__toggle"
+          id="navToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="Abrir menú de navegación"
+        >
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú desplegable para dispositivos móviles -->
+    <nav class="nav__mobile" id="mobileNav" aria-label="Navegación móvil" hidden>
+      <a href="#menu" class="nav__mobile-link" data-nav-link>Menú</a>
+      <a href="#nuestro-cafe" class="nav__mobile-link" data-nav-link>Nuestro café</a>
+      <a href="#comunidad" class="nav__mobile-link" data-nav-link>Comunidad</a>
+      <a href="#visitanos" class="nav__mobile-link" data-nav-link>Visítanos</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ Hero Principal ============ -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero__media img-slot">
+        <img
+          class="hero__img"
+          src="img/hero/hero-nodo-coffee.jpg"
+          alt="Interior luminoso de NODO Coffee con barra de madera y máquina de espresso"
+          width="1440"
+          height="810"
+          fetchpriority="high"
+        />
+      </div>
+
+      <div class="hero__panel">
+        <h1 class="display" id="heroTitle">Café de especialidad.<br /><em>Sin prisa.</em></h1>
+        <p class="hero__lead">Tueste fresco, repostería hecha cada mañana y un espacio cálido para quedarte.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#menu">Ver el menú</a>
+          <a class="ghost-link" href="#visitanos">Visítanos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Menú ============ -->
+    <section class="menu" id="menu" aria-labelledby="menuTitle">
+      <div class="container">
+        <div class="menu__head">
+          <h2 class="heading-lg" id="menuTitle">Nuestro menú</h2>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Categorías del menú" id="tabs"></div>
+
+        <div class="menu__cat-head">
+          <h3 class="heading" id="catTitle">Bebidas Calientes</h3>
+          <p class="menu__cat-desc" id="catDesc"></p>
+        </div>
+
+        <ul class="grid" id="grid" role="tabpanel" aria-labelledby="catTitle"></ul>
+      </div>
+    </section>
+
+    <!-- ============ Nuestro Café ============ -->
+    <section class="band band--cream band--ambient" id="nuestro-cafe" aria-labelledby="cafeTitle">
+      <!-- Orbe cálido de crema de café, anillos orbitales y trazo de aroma -->
+      <div class="coffee-ambient" aria-hidden="true">
+        <div class="coffee-orb coffee-orb--right" data-parallax-orb="0.16">
+          <span class="coffee-orb__ring coffee-orb__ring--outer"></span>
+          <span class="coffee-orb__ring coffee-orb__ring--inner"></span>
+          <span class="coffee-orb__sphere"></span>
+        </div>
+        <svg class="aroma-line" data-aroma-line viewBox="0 0 1440 520" fill="none" preserveAspectRatio="none">
+          <path d="M-80 410 C 180 350, 260 120, 440 165 C 580 200, 490 385, 650 370 C 830 352, 870 110, 1080 155 C 1260 194, 1270 390, 1520 340" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <div class="container split">
+        <div class="split__text">
+          <h2 class="display display--md" id="cafeTitle">Grano de altura,<br /><em>tueste cuidado.</em></h2>
+          <p class="split__lead">
+            Trabajamos con café de origen y horneamos cada mañana para servir bebidas equilibradas y repostería fresca.
+          </p>
+
+          <ul class="split__items">
+            <li class="feature-item">
+              <h3 class="label">100% Arábica de altura</h3>
+              <p>Grano seleccionado molido al instante para cada extracción.</p>
+            </li>
+            <li class="feature-item">
+              <h3 class="label">Tueste artesanal semanal</h3>
+              <p>Lotes pequeños con notas a cacao, caramelo y frutos secos.</p>
+            </li>
+            <li class="feature-item">
+              <h3 class="label">Repostería hecha cada mañana</h3>
+              <p>Galletas, brownies y sándwiches preparados al día.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="split__media split__media--stacked">
+          <div class="img-slot split__img-main">
+            <img
+              src="img/nosotros/salon-nodo.jpg"
+              alt="Salón interior de NODO Coffee con mesas de madera y luz natural"
+              loading="lazy"
+            />
+          </div>
+          <div class="img-slot split__img-accent">
+            <img
+              src="img/nosotros/nuestro-cafe.jpg"
+              alt="Portafiltro con café recién molido junto a una taza de latte"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Comunidad (Galería editorial) ============ -->
+    <section class="band band--sand band--ambient community" id="comunidad" aria-labelledby="commTitle">
+      <!-- Orbe y anillos sutiles flotando detrás de la galería -->
+      <div class="coffee-ambient" aria-hidden="true">
+        <div class="coffee-orb coffee-orb--left" data-parallax-orb="-0.14">
+          <span class="coffee-orb__ring coffee-orb__ring--outer"></span>
+          <span class="coffee-orb__ring coffee-orb__ring--inner"></span>
+          <span class="coffee-orb__sphere"></span>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="community__header">
+          <h2 class="heading-lg" id="commTitle">Nuestro ritmo <em>en comunidad.</em></h2>
+        </div>
+
+        <ul class="community__grid">
+          <li class="comm-card">
+            <div class="img-slot comm-card__media">
+              <img
+                src="img/comunidad/nodo-comunidad-1.jpg"
+                alt="Amigos compartiendo café y galletas en una mesa de madera"
+                loading="lazy"
+              />
+            </div>
+            <div class="comm-card__body">
+              <h3 class="label">Charlas entre amigos</h3>
+            </div>
+          </li>
+
+          <li class="comm-card">
+            <div class="img-slot comm-card__media">
+              <img
+                src="img/comunidad/nodo-comunidad-2.jpg"
+                alt="Mesa tranquila con libreta, computadora y latte frío"
+                loading="lazy"
+              />
+            </div>
+            <div class="comm-card__body">
+              <h3 class="label">Espacio para enfocarte</h3>
+            </div>
+          </li>
+
+          <li class="comm-card">
+            <div class="img-slot comm-card__media">
+              <img
+                src="img/comunidad/nodo-comunidad-3.jpg"
+                alt="Método de café filtrado en cerámica junto a un tocadiscos"
+                loading="lazy"
+              />
+            </div>
+            <div class="comm-card__body">
+              <h3 class="label">Métodos y música</h3>
+            </div>
+          </li>
+
+          <li class="comm-card">
+            <div class="img-slot comm-card__media">
+              <img
+                src="img/comunidad/nodo-comunidad-4.jpg"
+                alt="Dos personas compartiendo tazas de cappuccino y pastel"
+                loading="lazy"
+              />
+            </div>
+            <div class="comm-card__body">
+              <h3 class="label">Pausas compartidas</h3>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Visítanos ============ -->
+    <section class="visit" id="visitanos" aria-labelledby="visitTitle">
+      <div class="container">
+        <div class="visit__space-head">
+          <h2 class="heading-lg" id="visitTitle">Nuestro espacio</h2>
+        </div>
+
+        <div class="gallery">
+          <div class="img-slot gallery__item">
+            <img
+              src="img/visitanos/nodo-galeria-1.jpg"
+              alt="Barra de espresso y vitrina de repostería artesanal en NODO Coffee"
+              loading="lazy"
+            />
+          </div>
+          <div class="img-slot gallery__item">
+            <img
+              src="img/visitanos/nodo-galeria-2.jpg"
+              alt="Mesas de madera, bancas tapizadas y luz natural en NODO Coffee"
+              loading="lazy"
+            />
+          </div>
+          <div class="img-slot gallery__item">
+            <img
+              src="img/visitanos/nodo-galeria-3.jpg"
+              alt="Señalización minimalista de NODO Coffee sobre pared de textura arena"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="container split split--reverse visit__location">
+        <div class="split__media visit-map">
+          <div class="visit-map__frame-wrap">
+            <iframe
+              id="visitMapFrame"
+              class="visit-map__iframe"
+              title="Mapa de ubicación de referencia de NODO Coffee"
+              src="https://maps.google.com/maps?q=Tegucigalpa,+Honduras&amp;z=14&amp;hl=es&amp;output=embed"
+              data-src="https://maps.google.com/maps?q=Tegucigalpa,+Honduras&amp;z=14&amp;hl=es&amp;output=embed"
+              width="600"
+              height="480"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+          <div class="visit-map__footer">
+            <a
+              class="btn btn--primary visit-map__btn"
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=Tegucigalpa,+Honduras"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir indicaciones hacia NODO Coffee en Google Maps"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Cómo llegar en Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="split__text">
+          <h3 class="display display--md">Te esperamos<br /><em>todos los días.</em></h3>
+          <div class="split__items visit__info">
+            <div class="info-card">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4 class="label">Ubicación</h4>
+                <p>Avenida Principal, Distrito Café,<br />Tegucigalpa, Honduras.</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <h4 class="label">Horario</h4>
+                <dl class="hours">
+                  <div><dt>Lunes a domingo</dt><dd>7:00 a. m. – 9:00 p. m.</dd></div>
+                </dl>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+              </div>
+              <div>
+                <h4 class="label">Servicios y contacto</h4>
+                <p class="info-card__contact">WhatsApp: +504 0000-0000</p>
+                <ul class="chips">
+                  <li class="chip--olive">Wi-Fi rápido</li>
+                  <li>Enchufes en mesas</li>
+                  <li>Estacionamiento</li>
+                  <li>Para llevar</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Pie de página ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="logo" href="#">
+          <img
+            src="img/logo/logo-nodo-coffee.jpg"
+            alt="Logotipo de NODO Coffee"
+            class="logo__img"
+            width="44"
+            height="44"
+          />
+          <span class="logo__text">NODO<span>Coffee</span></span>
+        </a>
+        <p class="footer__tag">Café de especialidad. Sin prisa.</p>
+        <p class="footer__meta">
+          Avenida Principal, Distrito Café, Tegucigalpa.<br />
+          Todos los días, 7:00 a. m. – 9:00 p. m.
+        </p>
+      </div>
+
+      <nav aria-label="Pie de página" class="footer__cols">
+        <div>
+          <h3>Menú</h3>
+          <a href="#menu" data-cat="calientes">Bebidas Calientes</a>
+          <a href="#menu" data-cat="frias">Bebidas Frías</a>
+          <a href="#menu" data-cat="salados">Salados y Brunch</a>
+          <a href="#menu" data-cat="postres">Repostería y Postres</a>
+        </div>
+        <div>
+          <h3>NODO Coffee</h3>
+          <a href="#nuestro-cafe">Nuestro café</a>
+          <a href="#comunidad">Comunidad</a>
+          <a href="#visitanos">Visítanos</a>
+        </div>
+        <div>
+          <h3>Contacto</h3>
+          <p class="footer__item">WhatsApp: +504 0000-0000</p>
+          <p class="footer__item">Instagram: @nodocoffee</p>
+        </div>
+      </nav>
+    </div>
+    <p class="container footer__fine">© 2026 NODO Coffee · Demo diseñada por NODO.</p>
+  </footer>
+
+  <!-- ============ Detalle de producto ============ -->
+  <dialog class="product" id="productDialog" aria-labelledby="pTitle">
+    <div class="product__top">
+      <svg class="swoosh" viewBox="0 0 700 700" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-60 780 C 160 430, 420 250, 780 190" fill="none" stroke="rgba(167, 109, 77, 0.13)" stroke-width="150" />
+      </svg>
+      <div class="product__inner">
+        <div class="product__info">
+          <nav class="product__crumb" aria-label="Ruta">
+            <button type="button" class="back" id="pBack" aria-label="Volver al menú">
+              <svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2 2 8l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <span>Menú</span> / <span id="pCrumbCat"></span> / <strong id="pCrumbName"></strong>
+          </nav>
+
+          <span class="badge" id="pBadge" hidden></span>
+          <h2 class="product__title" id="pTitle"></h2>
+          <p class="product__desc" id="pDesc"></p>
+
+          <ul class="facts" id="pFacts"></ul>
+
+          <div class="opt" id="pSizesWrap">
+            <h3 class="opt__title" id="pSizesTitle">Presentación</h3>
+            <div class="sizes" id="pSizes" role="radiogroup" aria-label="Presentación u opción"></div>
+          </div>
+
+          <div class="opt" id="pMilkWrap">
+            <h3 class="opt__title">Opciones de leche</h3>
+            <div class="pills" id="pMilk" role="radiogroup" aria-label="Tipo de leche"></div>
+          </div>
+
+          <div class="opt" id="pIngrWrap">
+            <h3 class="opt__title">Ingredientes y opciones</h3>
+            <ul class="chips" id="pIngr"></ul>
+          </div>
+
+          <div class="product__price-bar">
+            <div class="product__price-box">
+              <span>Precio en cafetería</span>
+              <strong id="pPrice"></strong>
+            </div>
+            <button type="button" class="btn btn--outline" id="pCloseBtn">
+              Volver al menú
+            </button>
+          </div>
+        </div>
+
+        <div class="product__media">
+          <div class="product__img img-slot">
+            <img id="pImg" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="related container">
+      <h3 class="heading-sm">También te puede gustar</h3>
+      <ul class="grid grid--related" id="pRelated"></ul>
+    </div>
+  </dialog>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
